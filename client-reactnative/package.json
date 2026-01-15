@@ -46,7 +46,7 @@
     "crypto": "^1.0.1",
     "date-fns": "^2.28.0",
     "dayjs": "^1.11.6",
-    "diff": "^5.1.0",
+    "diff": "^8.0.3",
     "eslint-plugin-prettier": "^5.1.0",
     "ethers": "5.7.2",
     "events": "^3.3.0",
