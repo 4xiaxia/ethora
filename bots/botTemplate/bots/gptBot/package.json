@@ -13,8 +13,8 @@
   "author": "Dappros, Anton Kolot",
   "license": "ISC",
   "dependencies": {
-    "@pdftron/pdfnet-node": "^10.1.1",
-    "canvas": "^2.11.2",
+    "@pdftron/pdfnet-node": "^11.10.0",
+    "canvas": "^3.2.1",
     "csv-parser": "^3.0.0",
     "dotenv": "^16.0.3",
     "file-saver": "^2.0.5",
@@ -27,7 +27,7 @@
     "pdf-parse": "^1.1.1",
     "pdf2image": "^1.2.3",
     "pdf2pic": "^2.2.1",
-    "pdfjs-dist": "^3.7.107",
+    "pdfjs-dist": "^5.4.530",
     "rimraf": "^5.0.1",
     "tesseract.js": "^4.1.0",
     "uuid": "^9.0.0"
