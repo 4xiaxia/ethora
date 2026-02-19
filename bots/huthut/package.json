@@ -7,7 +7,7 @@
   "dependencies": {
     "@xmpp/client": "^0.13.1",
     "@xmpp/debug": "^0.13.0",
-    "axios": "^0.27.2",
+    "axios": "^0.30.3",
     "dotenv": "^16.0.1"
   }
 }
