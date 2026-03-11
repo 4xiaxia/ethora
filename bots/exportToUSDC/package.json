@@ -17,7 +17,7 @@
     "@xmpp/client": "^0.13.1",
     "axios": "^0.27.2",
     "dotenv": "^16.0.2",
-    "sequelize": "^6.28.0",
+    "sequelize": "^6.37.8",
     "sqlite3": "^5.1.4",
     "web3": "^1.7.5"
   },
